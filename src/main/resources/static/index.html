@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão de Alunos e Dificuldades / CEF02 ARAPOANGA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>📝 Cadastro de Aluno</h2>
+    <h2>📊 Acompanhamento de Dificuldades</h2>
+    <form id="formCadastro" enctype="multipart/form-data">
+        <div class="form-group">
+            <label for="nome">Nome do Aluno:</label>
+            <input type="text" id="nome" name="nome" required>
+        </div>
+        <div class="form-group">
+            <label for="turma">Turma:</label>
+            <input type="text" id="turma" name="turma" placeholder="Ex: 5º Ano A" required>
+        </div>
+        <div class="form-group">
+            <label for="foto">Foto do Aluno:</label>
+            <input type="file" id="foto" name="foto" accept="image/*">
+        </div>
+        <div class="form-group">
+            <label for="relato">Relato das Dificuldades de Aprendizagem:</label>
+            <textarea id="relato" name="relato" rows="4"></textarea>
+        </div>
+        <button type="submit">Salvar Cadastro</button>
+    </form>
+
+    <hr style="margin: 40px 0;">
+
+    <h2>🔍 Visualização por Turma</h2>
+    <div class="actions-view">
+        <select id="selectTurma">
+            <option value="">Selecione uma turma...</option>
+        </select>
+        <button id="btnFiltrar">Visualizar Turma</button>
+        <button id="btnGerarPDF" style="background-color: #28a745;">Gerar PDF da Turma</button>
+    </div>
+
+    <div class="grid-alunos" id="listaAlunos">
+        </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
